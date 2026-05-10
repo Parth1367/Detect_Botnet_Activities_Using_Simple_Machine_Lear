@@ -1,0 +1,10 @@
+# Import necessary libraries    # You already did in code above but for clarity here are all lines of codes.
+from sklearn import preprocessing  
+import numpy as np    
+import pandas as pd     
+from keras_self_organizing_map import SOMMap        # This is a custom implementation, you can use any library or package to train your own Self Organizing Map  (SOM). It's recommended that this one isn’t used for beginners unless they want something more complex. Also remember the botnet data should be labeled and separated properly before training SOM as it is a supervised learning task not an unsupervised, semi-supervised or reinforcement based machine learning algorithm like autoencoder
+ 
+# Load your dataset (botNetData) into pandas DataFrame for better understanding of each column's content   # You also already did in code above but here I will describe it. In a real scenario where you have to load the data, replace 'yourdatasetfilepath', and with actual file path 
+df = pd.read_csv('botNetData')     # Insert your dataset filename/location (replace botnetdata), please note that this is just an example of how it should be done in real-world scenario according to data set requirements    df  = ...   # This will depend on the actual csv file you have and what columns are present.
+features = df[['FeatureName']]     # Replace 'yourdatasetlabelsname' with your specific column names from dataset (replace FeatureName), ensure these correspond correctly in order for successful ML model construction    features  = ...   # This will depend on the actual csv file you have and what columns are present.
+label = df['LabelColumn']      # Labels should be named as per labels collection name ('yourdatasetlabelsname')  If your data has different type or more than one column then this part needs modification, also ensure that all preprocessed datasets (which contain label values) get fed into SOM properly.
